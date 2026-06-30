@@ -1,0 +1,9 @@
+{
+  "livePreview": true,
+  "showFrontmatter": false,
+  "defaultViewMode": "preview",
+  "strictLineBreaks": false,
+  "showLineNumber": true,
+  "spellcheck": false,
+  "readableLineLength": true
+}
